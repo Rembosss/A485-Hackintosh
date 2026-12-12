@@ -1,0 +1,16 @@
+.DS_Store
+._*
+*.log
+*.zip
+*.bak
+*.old
+*.orig
+*.key
+*.pem
+opencore-*.txt
+panic-*.txt
+config.plist.*
+nvram.plist
+EFI-*/
+com.apple.recovery.boot/
+SysReport/
